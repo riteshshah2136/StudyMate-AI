@@ -1,0 +1,23 @@
+# Core LangChain
+langchain>=1.0.0
+langchain-core>=1.0.0
+langchain-text-splitters>=1.0.0
+
+# Google Gemini integration (chat model + embeddings)
+langchain-google-genai>=4.5.0
+
+# Vector database
+langchain-chroma>=1.0.0
+chromadb>=1.0.0
+
+# PDF/document loading
+pypdf>=5.0.0
+
+# Environment variables (.env)
+python-dotenv>=1.0.0
+
+# Optional web app interface
+streamlit>=1.40.0
+
+# Optional: useful for loading HTML/web pages
+beautifulsoup4>=4.12.0

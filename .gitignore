@@ -1,0 +1,17 @@
+
+# Virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# ChromaDB
+chroma_db/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Uploaded PDF files
+document loaders/*.pdf

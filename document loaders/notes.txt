@@ -1,0 +1,88 @@
+RAG TEST NOTES: INTRODUCTION TO RENEWABLE ENERGY
+Document ID: RE-101
+Version: 1.0
+Prepared for: Retrieval-Augmented Generation (RAG) testing
+
+PURPOSE
+These notes provide a small, self-contained knowledge base for testing a RAG application. They contain definitions, specific facts, comparisons, and questions that can be answered by retrieving relevant passages. The information is fictional only where explicitly stated; the general explanations are educational.
+
+1. WHAT IS RENEWABLE ENERGY?
+Renewable energy comes from natural sources that are replenished on a human timescale. Common examples include sunlight, wind, flowing water, geothermal heat, and sustainably sourced biomass. Renewable does not automatically mean impact-free: every energy technology has environmental, land-use, material, and lifecycle considerations.
+
+2. SOLAR ENERGY
+Solar photovoltaic (PV) panels convert sunlight directly into electricity using semiconductor materials. An inverter converts the panels' direct-current (DC) electricity into alternating-current (AC) electricity for typical household use or grid connection.
+Solar thermal systems use sunlight as heat rather than directly converting it into electricity. For example, a solar water heater transfers collected heat to water stored in an insulated tank.
+Solar generation varies with daylight, weather, season, panel orientation, and shading. Batteries can store some excess electricity for use later, but storage adds cost and material requirements.
+
+3. WIND ENERGY
+Wind turbines convert the kinetic energy of moving air into electrical energy. The blades rotate a rotor, which drives a generator either directly or through a gearbox, depending on the turbine design.
+Onshore wind farms are built on land. Offshore wind farms are installed in bodies of water, where wind speeds may be stronger and more consistent, but construction and maintenance are often more complex and expensive.
+Wind output changes as wind speed changes. Turbines are designed to operate within a specified wind-speed range and are shut down in conditions that exceed their safe operating limits.
+
+4. HYDROPOWER
+Hydropower generates electricity from moving or falling water. In a conventional reservoir plant, stored water flows through a penstock and turns a turbine connected to a generator.
+Run-of-river plants use the natural flow of a river and generally have less water-storage capacity than large reservoir projects. Pumped-storage hydropower moves water to an upper reservoir when electricity is plentiful and releases it through turbines when electricity demand is high. It is an energy-storage method, not a primary energy source.
+Hydropower can provide dispatchable electricity, but dams may alter river ecosystems, fish migration, sediment movement, and the lives of nearby communities.
+
+5. GEOTHERMAL ENERGY
+Geothermal energy uses heat from within the Earth. A geothermal power plant may bring hot water or steam from underground reservoirs to drive a turbine. Geothermal heat pumps use relatively stable shallow-ground temperatures to heat or cool buildings; they do not generate electricity.
+Geothermal resources are location-dependent. Suitable sites may provide steady output, but drilling and exploration can be costly.
+
+6. BIOMASS
+Biomass is organic material from plants, agricultural residues, forestry residues, or certain wastes. It can be burned directly for heat or converted into fuels such as biogas and biofuels.
+Whether biomass is sustainable depends on how it is sourced and processed. Factors include land-use change, regrowth rates, transport, air pollution, and competition with food production. Biomass should not be assumed to be carbon-neutral in every situation.
+
+7. ENERGY STORAGE AND THE ELECTRICITY GRID
+Electricity supply and demand must be balanced continuously. Variable sources such as solar and wind can be combined with storage, flexible demand, transmission connections, and dispatchable generation to help maintain grid reliability.
+A lithium-ion battery stores and releases electricity through electrochemical reactions. Its useful life depends on factors such as temperature, depth of discharge, charging rate, and operating conditions.
+Pumped-storage hydropower stores energy by moving water between reservoirs at different elevations. Round-trip efficiency is the ratio of energy recovered to energy used to store it; it is always less than 100 percent because of losses.
+
+8. COMPARISON OF RENEWABLE SOURCES
+Solar PV: Main input is sunlight. A key limitation is variation between day and night and with weather. Common uses include rooftop electricity and utility-scale solar farms.
+Wind: Main input is moving air. A key limitation is changing wind conditions and the need for suitable sites. Common uses include onshore and offshore wind farms.
+Hydropower: Main input is moving or falling water. A key consideration is the ecological and social impact of water infrastructure. Common uses include reservoir, run-of-river, and pumped-storage facilities.
+Geothermal: Main input is heat from the Earth. A key limitation is geographic availability and drilling cost. Common uses include electricity generation and building heating or cooling.
+Biomass: Main input is organic matter. A key consideration is sustainable sourcing and emissions. Common uses include heat, electricity, biogas, and liquid biofuels.
+
+9. IMPORTANT TERMS
+Capacity: The maximum output a power plant or device is designed to provide under specified conditions.
+Capacity factor: Actual energy produced over a period divided by the energy that would have been produced if the system operated at full capacity for the entire period.
+Intermittency: Variation or unavailability in energy production over time. Solar and wind are variable resources; their output is not constant.
+Dispatchable generation: Electricity generation that can be adjusted on request, within the plant's operating constraints.
+Grid: The interconnected system that delivers electricity from generators to consumers.
+Inverter: An electronic device that converts DC electricity into AC electricity.
+Efficiency: The ratio of useful output energy to input energy, usually expressed as a percentage.
+
+10. MINI CASE STUDY: SUNRISE COMMUNITY
+The fictional Sunrise Community has 200 homes. It installs a 150-kilowatt rooftop solar PV system and a battery with 300 kilowatt-hours of usable storage. The solar system produces the most electricity around midday on clear days. The battery can store some surplus daytime electricity and discharge it in the evening.
+The battery's 300 kWh figure describes its usable energy capacity, not its power rating. A battery's power rating, measured in kilowatts (kW), describes how quickly it can charge or discharge. Energy capacity, measured in kilowatt-hours (kWh), describes how much energy it can store.
+The community still uses the electricity grid when local generation and stored energy are insufficient. This example does not specify the battery's power rating, round-trip efficiency, or the homes' electricity demand; those values cannot be calculated from the information provided.
+
+11. TEST QUESTIONS
+Q1. What is the difference between solar photovoltaic and solar thermal technology?
+Q2. Which component converts the DC electricity from a typical solar PV system into AC electricity?
+Q3. Why can offshore wind projects be more complex to maintain than onshore projects?
+Q4. What is the difference between run-of-river hydropower and pumped-storage hydropower?
+Q5. Do geothermal heat pumps generate electricity?
+Q6. Name three factors that affect whether biomass is sustainable.
+Q7. What does battery energy capacity measured in kWh describe?
+Q8. In the Sunrise Community example, what is the solar system's rated capacity?
+Q9. Can the battery's power rating be determined from the case study? Explain.
+Q10. Why does combining solar and wind with storage and grid connections help reliability?
+
+12. ANSWER KEY
+A1. Solar PV converts sunlight directly into electricity; solar thermal captures sunlight as heat.
+A2. An inverter.
+A3. Offshore sites are in bodies of water, making construction and maintenance more complex and often more expensive.
+A4. Run-of-river plants use a river's natural flow and usually have limited storage. Pumped-storage plants move water between reservoirs to store and release energy.
+A5. No. Geothermal heat pumps use shallow-ground temperatures to heat or cool buildings.
+A6. Any three of: land-use change, regrowth rates, transport, air pollution, or competition with food production.
+A7. It describes how much energy the battery can store.
+A8. 150 kW.
+A9. No. The case study gives usable energy capacity (300 kWh), but not the battery's power rating (kW).
+A10. Storage can shift energy over time, transmission can move electricity between areas, and flexible or dispatchable resources can help balance variable generation.
+
+RAG EVALUATION NOTES
+Use questions Q1-Q10 to test retrieval and grounded answer generation. Try asking questions with different wording, such as "What changes DC to household AC in a PV setup?" to test semantic retrieval.
+For a grounding test, ask: "What is the battery power rating in the Sunrise Community?" A correct answer should say that the document does not provide this information. The system should not invent a number.
+For a multi-chunk test, ask: "Compare solar, wind, and hydropower limitations." A useful answer should retrieve and combine information from multiple sections.
